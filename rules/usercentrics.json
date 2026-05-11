@@ -1,0 +1,13 @@
+{
+  "format_version": "nobanners-1.0",
+  "name": "Usercentrics",
+  "detectCMP": [{ "exists": "[data-testid='uc-banner']" }],
+  "detectPopup": [{ "exists": "[data-testid='uc-banner']" }],
+  "prehideSelectors": ["[data-testid='uc-banner']"],
+  "optOut": [
+    { "click": "[data-testid='uc-deny-all']" },
+    { "click": "[data-testid='uc-button-deny']", "optional": true }
+  ],
+  "shadowRoot": true,
+  "fallbackHide": true
+}

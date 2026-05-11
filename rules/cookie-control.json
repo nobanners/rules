@@ -1,0 +1,12 @@
+{
+  "format_version": "nobanners-1.0",
+  "name": "CookieControl",
+  "detectCMP": [{ "exists": "#ccc" }],
+  "detectPopup": [{ "exists": "#ccc-notify" }],
+  "prehideSelectors": ["#ccc"],
+  "optOut": [
+    { "click": "#ccc-reject-settings" },
+    { "click": ".ccc-reject-settings", "optional": true }
+  ],
+  "fallbackHide": true
+}

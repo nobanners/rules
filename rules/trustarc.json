@@ -1,0 +1,13 @@
+{
+  "format_version": "nobanners-1.0",
+  "name": "TrustArc",
+  "detectCMP": [{ "exists": "#truste-consent-track" }],
+  "detectPopup": [{ "exists": "#truste-consent-track" }],
+  "prehideSelectors": ["#truste-consent-track", "#truste-show-consent"],
+  "optOut": [
+    { "click": ".pdynamicbutton .call" },
+    { "click": "#truste-consent-required", "optional": true }
+  ],
+  "allFrames": true,
+  "fallbackHide": true
+}

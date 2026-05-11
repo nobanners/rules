@@ -1,0 +1,13 @@
+{
+  "format_version": "nobanners-1.0",
+  "name": "OneTrust",
+  "detectCMP": [{ "exists": "#onetrust-banner-sdk" }],
+  "detectPopup": [{ "exists": "#onetrust-banner-sdk" }],
+  "prehideSelectors": ["#onetrust-consent-sdk", "#onetrust-banner-sdk"],
+  "optOut": [
+    { "click": "#onetrust-reject-all-handler" },
+    { "click": ".ot-pc-refuse-all-handler", "optional": true },
+    { "click": ".onetrust-reject-all-handler", "optional": true }
+  ],
+  "fallbackHide": true
+}

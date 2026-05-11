@@ -1,0 +1,12 @@
+{
+  "format_version": "nobanners-1.0",
+  "name": "CookieYes",
+  "detectCMP": [{ "exists": ".cky-consent-container" }],
+  "detectPopup": [{ "exists": ".cky-consent-container" }],
+  "prehideSelectors": [".cky-consent-container", ".cky-overlay"],
+  "optOut": [
+    { "click": ".cky-btn-reject" },
+    { "click": "[data-cky-tag='reject-button']", "optional": true }
+  ],
+  "fallbackHide": true
+}

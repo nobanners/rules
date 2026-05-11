@@ -1,0 +1,12 @@
+{
+  "format_version": "nobanners-1.0",
+  "name": "Quantcast",
+  "detectCMP": [{ "exists": "#qc-cmp2-container" }],
+  "detectPopup": [{ "exists": "#qc-cmp2-container" }],
+  "prehideSelectors": ["#qc-cmp2-container", "#qc-cmp2-ui"],
+  "optOut": [
+    { "click": ".qc-cmp2-summary-buttons button:first-child" },
+    { "click": "[mode='secondary']", "optional": true }
+  ],
+  "fallbackHide": true
+}

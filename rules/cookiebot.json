@@ -1,0 +1,11 @@
+{
+  "format_version": "nobanners-1.0",
+  "name": "Cookiebot",
+  "detectCMP": [{ "exists": "#CybotCookiebotDialog" }],
+  "detectPopup": [{ "exists": "#CybotCookiebotDialog" }],
+  "prehideSelectors": ["#CybotCookiebotDialog", "#CybotCookiebotDialogBodyUnderlay"],
+  "optOut": [
+    { "click": "#CybotCookiebotDialogBodyButtonDecline" }
+  ],
+  "fallbackHide": true
+}

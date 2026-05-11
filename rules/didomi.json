@@ -1,0 +1,12 @@
+{
+  "format_version": "nobanners-1.0",
+  "name": "Didomi",
+  "detectCMP": [{ "exists": "#didomi-host" }],
+  "detectPopup": [{ "exists": "#didomi-popup" }],
+  "prehideSelectors": ["#didomi-host", "#didomi-popup"],
+  "optOut": [
+    { "click": "#didomi-notice-disagree-button" },
+    { "click": ".didomi-continue-without-agreeing", "optional": true }
+  ],
+  "fallbackHide": true
+}
